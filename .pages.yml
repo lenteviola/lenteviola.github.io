@@ -1,0 +1,183 @@
+media:
+  input: media
+  output: /media
+  extensions:
+  - jpg
+  - jpeg
+  - png
+  - webp
+  rename: random
+content:
+- name: archive
+  label: Archive entries
+  type: file
+  path: data/archive.json
+  fields:
+  - name: entries
+    label: Entries
+    type: object
+    list: true
+    fields:
+    - name: id
+      label: Archive ID (leave blank for new entry)
+      type: string
+    - name: category
+      label: Collection
+      type: select
+      required: true
+      options:
+        values:
+        - terra
+        - caelum
+        - scriptum
+    - name: album
+      label: Album key (e.g. iasi, skies, observation)
+      type: string
+      required: true
+    - name: albumName
+      label: Album display name
+      type: string
+    - name: title
+      label: Title
+      type: string
+      required: true
+    - name: titleEn
+      label: English title
+      type: string
+    - name: language
+      label: Language
+      type: select
+      options:
+        values:
+        - it
+        - en
+    - name: photo
+      label: Photograph
+      type: image
+    - name: featured
+      label: Featured on home
+      type: boolean
+    - name: published
+      label: Published (disable to hide)
+      type: boolean
+      default: true
+    - name: notes
+      label: Entry text
+      type: text
+    - name: notesEn
+      label: English translation
+      type: text
+    - name: date
+      label: Date (YYYY-MM-DD)
+      type: string
+    - name: location
+      label: City or region
+      type: string
+    - name: camera
+      label: Camera
+      type: string
+    - name: lens
+      label: Lens
+      type: string
+    - name: exposure
+      label: Exposure per frame
+      type: string
+    - name: iso
+      label: ISO
+      type: string
+    - name: aperture
+      label: Aperture
+      type: string
+    - name: focal
+      label: Focal length
+      type: string
+    - name: object
+      label: Celestial object
+      type: string
+    - name: constellation
+      label: Constellation
+      type: string
+    - name: technique
+      label: Technique
+      type: string
+    - name: frames
+      label: Number of frames
+      type: string
+    - name: integration
+      label: Total integration time
+      type: string
+    - name: processing
+      label: Processing notes
+      type: string
+    - name: sourceName
+      label: Original filename
+      type: string
+- name: site
+  label: Site settings
+  type: file
+  path: data/settings.json
+  fields:
+  - name: authorName
+    label: Author display name
+    type: string
+  - name: authorPhoto
+    label: Author photo
+    type: image
+  - name: aboutIt
+    label: About in Italian
+    type: text
+  - name: aboutEn
+    label: About in English
+    type: text
+  - name: interests
+    label: Interests
+    type: text
+  - name: equipment
+    label: Equipment (one item per line)
+    type: text
+  - name: languages
+    label: Languages (one per line)
+    type: text
+  - name: established
+    label: Established
+    type: string
+  - name: instagram
+    label: Instagram username (optional)
+    type: string
+  - name: analyticsCode
+    label: GoatCounter site code (not a password)
+    type: string
+  - name: mapPlaces
+    label: Atlas locations
+    type: object
+    list: true
+    fields:
+    - name: name
+      label: City / region
+      type: string
+      required: true
+    - name: latitude
+      label: Latitude
+      type: number
+      required: true
+    - name: longitude
+      label: Longitude
+      type: number
+      required: true
+    - name: category
+      label: Collection
+      type: select
+      options:
+        values:
+        - terra
+        - caelum
+        - scriptum
+    - name: album
+      label: Album key
+      type: string
+    - name: description
+      label: Description
+      type: text
+settings:
+  content:
+    merge: true
