@@ -1,9 +1,14 @@
 {
   "authorName": "",
+  "authorPhoto": "",
   "aboutIt": "Sono uno studente di lingua e letteratura inglese, appassionato di fotografia, astronomia, storia e viaggi. Lente Viola nasce dalla mia curiosità per il mondo e dal desiderio di conservarne piccoli frammenti. È anche uno spazio in cui posso esercitarmi con l'italiano e migliorarlo attraverso la scrittura.",
   "aboutEn": "I am a student of English Language and Literature with a passion for photography, astronomy, history and travel. Lente Viola was born from my curiosity about the world and my desire to preserve small fragments of it. It is also a space where I can practise Italian and improve it through writing.",
-  "authorPhoto": "",
-  "analyticsCode": "",
+  "interests": "Literature, Photography, Astronomy, History, Travel, Motorsports",
+  "equipment": "Canon EOS 650D\nCanon EF-S 18-55mm f/3.5-5.6 IS II\nSamsung Galaxy S26",
+  "languages": "Turkish\nEnglish (C1)\nItalian (A1.2 - Learning)",
+  "established": "December 2026",
+  "instagram": "lente.viola",
+  "analyticsCode": "lenteviola",
   "mapPlaces": [
     {
       "name": "Catalca, Istanbul, Turkey",
@@ -69,10 +74,5 @@
       "album": "iasi",
       "description": "Architecture, streets and university life."
     }
-  ],
-  "interests": "Literature, Photography, Astronomy, History, Travel, Motorsports",
-  "equipment": "Canon EOS 650D\nCanon EF-S 18-55mm f/3.5-5.6 IS II\nSamsung Galaxy S26",
-  "languages": "Turkish\nEnglish (C1)\nItalian (A1.2 - Learning)",
-  "established": "December 2026",
-  "instagram": "lente.viola"
+  ]
 }
