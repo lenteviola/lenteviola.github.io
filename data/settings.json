@@ -1,0 +1,78 @@
+{
+  "authorName": "",
+  "aboutIt": "Sono uno studente di lingua e letteratura inglese, appassionato di fotografia, astronomia, storia e viaggi. Lente Viola nasce dalla mia curiosità per il mondo e dal desiderio di conservarne piccoli frammenti. È anche uno spazio in cui posso esercitarmi con l'italiano e migliorarlo attraverso la scrittura.",
+  "aboutEn": "I am a student of English Language and Literature with a passion for photography, astronomy, history and travel. Lente Viola was born from my curiosity about the world and my desire to preserve small fragments of it. It is also a space where I can practise Italian and improve it through writing.",
+  "authorPhoto": "",
+  "analyticsCode": "",
+  "mapPlaces": [
+    {
+      "name": "Catalca, Istanbul, Turkey",
+      "latitude": 41.14324,
+      "longitude": 28.46154,
+      "category": "terra",
+      "album": "",
+      "description": "Town-level location."
+    },
+    {
+      "name": "Subasi, Catalca, Istanbul, Turkey",
+      "latitude": 41.223583,
+      "longitude": 28.455528,
+      "category": "terra",
+      "album": "",
+      "description": "Blossoms and night-sky observations; approximate neighbourhood location."
+    },
+    {
+      "name": "Cayeli, Rize, Turkey",
+      "latitude": 41.0923,
+      "longitude": 40.7292,
+      "category": "terra",
+      "album": "",
+      "description": "Coastal landscapes and evening skies."
+    },
+    {
+      "name": "Sarali, Sirtkoy, Cayeli, Rize, Turkey",
+      "latitude": 41.040353,
+      "longitude": 40.826172,
+      "category": "terra",
+      "album": "",
+      "description": "Photograph location supplied by the author."
+    },
+    {
+      "name": "Artvin, City Centre, Turkey",
+      "latitude": 41.18167,
+      "longitude": 41.82167,
+      "category": "terra",
+      "album": "",
+      "description": "Mountain city and valley views."
+    },
+    {
+      "name": "Izmit, Kocaeli, Turkey",
+      "latitude": 40.7721,
+      "longitude": 29.9506,
+      "category": "terra",
+      "album": "",
+      "description": "Evening skies over the city."
+    },
+    {
+      "name": "Kocaeli University, Umuttepe Campus, Izmit, Turkey",
+      "latitude": 40.81881,
+      "longitude": 29.92059,
+      "category": "terra",
+      "album": "",
+      "description": "Blue hour on campus; approximate campus location."
+    },
+    {
+      "name": "Iasi, Romania",
+      "latitude": 47.1585,
+      "longitude": 27.6014,
+      "category": "terra",
+      "album": "iasi",
+      "description": "Architecture, streets and university life."
+    }
+  ],
+  "interests": "Literature, Photography, Astronomy, History, Travel, Motorsports",
+  "equipment": "Canon EOS 650D\nCanon EF-S 18-55mm f/3.5-5.6 IS II\nSamsung Galaxy S26",
+  "languages": "Turkish\nEnglish (C1)\nItalian (A1.2 - Learning)",
+  "established": "December 2026",
+  "instagram": "lente.viola"
+}
